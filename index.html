@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <button onclick="toggleDarkMode()" class="dark-btn">
+    🌙 Dark mode
+  </button>
+  
+</head>
+<body>
+    <div class="app">
+        <h1>Student Task Manager</h1>
+        <p class="subtitle">
+            Organize your study tasks, deadlines and progress in one place ✨
+          </p>
+          
+        <div class="input-group">
+          <input type="text" id="taskInput" placeholder="Task name">
+          <input type="date" id="deadline">
+          <button onclick="addTask()">Add</button>
+        </div>
+      
+        <div class="filter">
+          <button onclick="filterTasks('all')">All</button>
+          <button onclick="filterTasks('done')">Completed</button>
+          <button onclick="filterTasks('todo')">Pending</button>
+        </div>
+        <div class="stats">
+            <div class="stat-box stat-total">
+              Total: <span id="totalCount">0</span>
+            </div>
+            <div class="stat-box stat-done">
+              Completed: <span id="doneCount">0</span>
+            </div>
+            <div class="stat-box stat-pending">
+              Pending: <span id="pendingCount">0</span>
+            </div>
+          </div>
+          
+          
+        <ul id="taskList"></ul>
+      </div>
+      <script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
